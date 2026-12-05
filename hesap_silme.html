@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ders Takip – Hesap ve Veri Silme / Account Deletion</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.7;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: #1e293b;
+      border-radius: 16px;
+      padding: 48px;
+      border: 1px solid #334155;
+    }
+    .badge {
+      display: inline-block;
+      background: #3b82f6;
+      color: white;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 99px;
+      margin-bottom: 24px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #f8fafc;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      color: #94a3b8;
+      font-size: 14px;
+      margin-bottom: 40px;
+    }
+    .lang-divider {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 40px 0 24px;
+    }
+    .lang-divider span {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #64748b;
+      white-space: nowrap;
+    }
+    .lang-divider::before, .lang-divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: #334155;
+    }
+    h2 {
+      font-size: 18px;
+      font-weight: 600;
+      color: #7dd3fc;
+      margin: 28px 0 10px;
+    }
+    p {
+      color: #cbd5e1;
+      margin-bottom: 14px;
+      font-size: 15px;
+    }
+    ul {
+      padding-left: 20px;
+      margin-bottom: 14px;
+    }
+    li {
+      color: #cbd5e1;
+      font-size: 15px;
+      margin-bottom: 6px;
+    }
+    .highlight {
+      background: #0f2a1a;
+      border-left: 3px solid #22c55e;
+      padding: 16px 20px;
+      border-radius: 8px;
+      margin: 20px 0;
+      color: #86efac;
+      font-weight: 500;
+    }
+    .footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid #334155;
+      color: #475569;
+      font-size: 13px;
+    }
+    a { color: #60a5fa; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="badge">Hesap ve Veri Silme · Account &amp; Data Deletion</div>
+    <h1>Ders Takip</h1>
+    <p class="subtitle">Geliştirici / Developer: Ders Takip (com.kpsstakip.app) · Son güncelleme: 5 Aralık 2026</p>
+
+    <div class="lang-divider"><span>🇹🇷 Türkçe</span></div>
+
+    <h2>Hesabını ve verilerini silmek için</h2>
+    <p>Aşağıdaki iki yoldan biriyle istek gönder:</p>
+    <ul>
+      <li><strong>E-posta ile:</strong> <strong>[greenredhighlighter@gmail.com]</strong> adresine “Hesap silme” konulu bir e-posta gönder.
+        Uygulamada Google ile giriş yaptığın e-posta adresini ve varsa sıralamadaki rumuzunu yaz.</li>
+      <li><strong>Uygulamadan:</strong> Ders Takip'i aç → “Öneri &amp; Hata Bildir” formunu aç → “Hesap silme” yazıp
+        Google hesabının e-posta adresiyle birlikte gönder.</li>
+    </ul>
+    <p>İstekler en geç <strong>7 gün</strong> içinde yerine getirilir ve sana e-postayla bilgi verilir.</p>
+
+    <h2>Silinen veriler</h2>
+    <ul>
+      <li>Google ile giriş hesap kaydın (Firebase Authentication)</li>
+      <li>Bulut yedeğindeki tüm çalışma verilerin (oturumlar, hedefler, notlar, program, video dersler listen ve notların)</li>
+      <li>Günlük sıralama ve Canlı Kütüphane kayıtların (rumuz, emoji, süreler, seri, sandalye)</li>
+      <li>Çalışma odalarındaki üyelik kayıtların ve gönderdiğin tebrik mesajları</li>
+      <li>İstersen geliştiriciye gönderdiğin geri bildirim mesajları</li>
+    </ul>
+
+    <h2>Saklanan veriler ve süreleri</h2>
+    <p>Silme isteğinden sonra bu veriler saklanmaz; yedek kopyalar dahil en geç 7 gün içinde silinir. Cihazındaki veriler
+      geliştiriciye ulaşmaz; onları uygulamada Ayarlar → “Tüm Verileri Sil” ile ya da uygulamayı kaldırarak sen silersin.</p>
+
+    <h2>Hesabını silmeden bazı verileri silmek</h2>
+    <p>Sıralamada görünmek istemiyorsan uygulamada “Gizli mod”u aç. Video dersler listeni ve notlarını Video Dersler bölümünden
+      kaldırabilirsin. Yalnızca bulut yedeğinin veya sıralama kayıtlarının silinmesini de yukarıdaki yollarla isteyebilirsin.</p>
+
+    <div class="lang-divider"><span>🇬🇧 English</span></div>
+
+    <h2>To delete your account and data</h2>
+    <ul>
+      <li><strong>By email:</strong> send an email titled “Account deletion” to <strong>[greenredhighlighter@gmail.com]</strong>
+        with the email address you signed in with and your leaderboard nickname, if any.</li>
+      <li><strong>In the app:</strong> open Ders Takip → “Suggestion &amp; Bug Report” → write “Account deletion” with your Google account email and send it.</li>
+    </ul>
+    <p>Requests are completed within <strong>7 days</strong>, and you are notified by email.</p>
+
+    <h2>Data that is deleted</h2>
+    <p>Your sign-in account record (Firebase Authentication), all cloud backup data (sessions, goals, notes, plan, video list and notes),
+      your daily leaderboard and Live Library entries, your study room records and cheer messages, and, on request, your feedback messages.</p>
+
+    <h2>Data that is kept</h2>
+    <p>Nothing is kept after a deletion request; backup copies are removed within 7 days as well. Data on your device never reaches the developer;
+      delete it with Settings → “Delete All Data” or by uninstalling the app.</p>
+
+    <div class="footer">© 2026 Ders Takip · com.kpsstakip.app</div>
+  </div>
+</body>
+</html>
