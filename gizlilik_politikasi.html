@@ -107,68 +107,125 @@
   <div class="container">
     <div class="badge">Gizlilik Politikası · Privacy Policy</div>
     <h1>Ders Takip</h1>
-    <p class="subtitle">Son güncelleme / Last updated: 18 Mayıs 2026</p>
+    <p class="subtitle">Son güncelleme / Last updated: 5 Aralık 2026 (v1.0.54)</p>
 
     <!-- TÜRKÇE -->
     <div class="lang-divider"><span>🇹🇷 Türkçe</span></div>
 
     <div class="highlight">
-      Bu uygulama hiçbir kişisel veri toplamaz ve dış sunuculara veri göndermez.
+      Çalışma verilerin önce cihazında saklanır. Yalnızca senin açtığın özellikler (bulut yedeği, sıralama, çalışma odaları,
+      video dersler, geri bildirim) çalışırken aşağıda yazan veriler ilgili hizmete gönderilir. Reklam ve analitik aracı kullanılmaz,
+      veriler satılmaz.
     </div>
 
-    <h2>Toplanan Veriler</h2>
-    <p>
-      Ders Takip uygulaması, çalışma oturumlarınıza ait notlar, süreler ve hedefler gibi
-      verileri yalnızca <strong>cihazınızın yerel depolama alanında</strong> saklar.
-      Bu veriler hiçbir sunucuya gönderilmez, üçüncü taraflarla paylaşılmaz ve
-      bulut ortamında depolanmaz.
-    </p>
+    <h2>Cihazında Saklananlar</h2>
+    <p>Çalışma oturumları, süreler, hedefler, notlar, yanlış soru fotoğrafları, hafıza kartları, program ve video dersler listen
+      (eklediğin YouTube listeleri, izleme ilerlemen ve video notların) cihazının yerel depolama alanında tutulur.</p>
 
-    <h2>İzinler</h2>
+    <h2>Buluta Gönderilenler</h2>
     <ul>
-      <li><strong>Bildirim İzni:</strong> Çalışma seansı hatırlatıcıları ve zamanlayıcı bildirimleri için kullanılır.</li>
-      <li><strong>Tam Zamanlı Alarm:</strong> Kullanıcının belirlediği saatte tam zamanında hatırlatıcı çalmak için kullanılır.</li>
-      <li><strong>Vibrasyon:</strong> Bildirimlerle birlikte titreşim sağlamak için kullanılır.</li>
+      <li><strong>Bulut yedeği (isteğe bağlı):</strong> Google hesabınla giriş yaparsan e-posta adresin ve hesap kimliğin
+        Google Firebase Authentication ile doğrulanır; çalışma verilerin (video dersler listen ve notların dahil) Google Firebase
+        Cloud Firestore'da yalnızca senin hesabına bağlı olarak saklanır.</li>
+      <li><strong>Günlük sıralama ve Canlı Kütüphane:</strong> Rumuzun, seçtiğin emoji, o günkü çalışma süren ve soru sayın,
+        serin, şu an çalışıp çalışmadığın ve kütüphanede seçtiğin sandalye, rastgele bir kullanıcı kimliğiyle Google Firebase
+        Realtime Database'e yazılır ve diğer kullanıcılara görünür. “Gizli mod”u açarsan bu bilgiler gönderilmez.</li>
+      <li><strong>Çalışma odaları:</strong> Bir odaya katılırsan rumuzun, emojin, durumun (çalışıyor/mola), çalıştığın ders ve
+        süren ile odaya yazdığın tebrik mesajları o odadaki kişilere görünür.</li>
+      <li><strong>Geri bildirim:</strong> “Öneri &amp; Hata Bildir” formunu gönderirsen yazdığın mesaj, uygulama sürümü ve cihaz
+        bilgisi (ekran boyutu, tarayıcı bilgisi) geliştiriciye Telegram üzerinden iletilir.</li>
     </ul>
 
     <h2>Üçüncü Taraf Hizmetler</h2>
-    <p>Bu uygulama herhangi bir analitik araç, reklam SDK'sı veya üçüncü taraf hizmet kullanmaz.</p>
+    <ul>
+      <li><strong>YouTube (Video Dersler):</strong> Video Dersler bölümü, videoları YouTube API Hizmetleri ile YouTube'un kendi
+        oynatıcısında gösterir. Video izlediğinde YouTube/Google kendi politikalarına göre veri toplayabilir. Bu özelliği kullanarak
+        <a href="https://www.youtube.com/t/terms">YouTube Hizmet Şartları</a>'nı kabul etmiş olursun; Google'ın verileri nasıl
+        işlediği <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>'nda yazar.
+        Uygulama YouTube reklamlarını engellemez veya değiştirmez.</li>
+      <li><strong>Google Firebase:</strong> Giriş, bulut yedeği, sıralama ve odalar için kullanılır
+        (<a href="https://firebase.google.com/support/privacy">Firebase gizlilik bilgisi</a>).</li>
+      <li><strong>Google Fonts:</strong> Yazı tipleri Google sunucularından yüklenir; bu sırada IP adresin Google'a ulaşır.</li>
+      <li><strong>Telegram:</strong> Yalnızca geri bildirim mesajlarını geliştiriciye iletmek için kullanılır.</li>
+    </ul>
+
+    <h2>İzinler</h2>
+    <ul>
+      <li><strong>Bildirim, tam zamanlı alarm, titreşim, cihaz açılınca başlatma:</strong> Sayaç, etüt zili ve hatırlatıcıların zamanında çalması için.</li>
+      <li><strong>Ekranı açık tutma ve pil iyileştirmesinden muafiyet:</strong> Sayaç çalışırken uygulamanın kapanmaması için.</li>
+      <li><strong>Kamera:</strong> Yanlış soru fotoğrafı çekmek için; fotoğraflar cihazında kalır (bulut yedeğini açarsan yedeğe dahil olabilir).</li>
+      <li><strong>İnternet:</strong> Yukarıdaki çevrim içi özellikler için.</li>
+    </ul>
+
+    <h2>Verilerini Silme</h2>
+    <p>Cihazındaki verileri Ayarlar → “Tüm Verileri Sil” ile silebilirsin. Video dersler listeni ve notlarını Video Dersler bölümünden
+      kaldırabilirsin. Bulut yedeğinin, hesap kaydının veya sıralama/oda kayıtlarının silinmesini “Öneri &amp; Hata Bildir” formundan
+      isteyebilirsin; istek en geç 7 gün içinde yerine getirilir. Ayrıca YouTube verilerine erişimi
+      <a href="https://security.google.com/settings/security/permissions">Google güvenlik ayarlarından</a> kaldırabilirsin.</p>
 
     <h2>Çocukların Gizliliği</h2>
-    <p>Uygulama 13 yaşın altındaki çocuklardan bilerek veri toplamaz.</p>
+    <p>Uygulama 13 yaşın altındaki çocuklardan bilerek kişisel veri toplamaz. Sıralama ve odalarda gerçek adını değil, bir rumuz kullanman önerilir.</p>
 
-    <h2>İletişim</h2>
-    <p>Herhangi bir sorunuz için bizimle iletişime geçebilirsiniz.</p>
+    <h2>Değişiklikler ve İletişim</h2>
+    <p>Bu metin yeni özelliklerle güncellenir; tarih en üstte yazar. Soruların için uygulamadaki “Öneri &amp; Hata Bildir” formunu kullanabilirsin.</p>
 
     <!-- ENGLISH -->
     <div class="lang-divider"><span>🇬🇧 English</span></div>
 
     <div class="highlight">
-      This application does not collect any personal data and does not transmit data to external servers.
+      Your study data is stored on your device first. Only when you use an online feature (cloud backup, leaderboard, study rooms,
+      video lessons, feedback) is the data listed below sent to that service. No ads or analytics tools are used and no data is sold.
     </div>
 
-    <h2>Data Collection</h2>
-    <p>
-      Ders Takip stores your study session data — such as notes, durations, and goals —
-      exclusively in your <strong>device's local storage</strong>. This data is never sent
-      to any server, never shared with third parties, and never stored in the cloud.
-    </p>
+    <h2>Stored on Your Device</h2>
+    <p>Study sessions, durations, goals, notes, mistake photos, flashcards, your plan and your video lessons list (the YouTube playlists
+      you add, your watch progress and video notes) are kept in your device's local storage.</p>
 
-    <h2>Permissions</h2>
+    <h2>Sent to the Cloud</h2>
     <ul>
-      <li><strong>Notifications:</strong> Used to send study session reminders and timer alerts.</li>
-      <li><strong>Exact Alarm:</strong> Used to ring reminders at the precise time set by the user.</li>
-      <li><strong>Vibration:</strong> Used to provide haptic feedback alongside notifications.</li>
+      <li><strong>Cloud backup (optional):</strong> If you sign in with Google, your email address and account ID are verified by Google
+        Firebase Authentication, and your study data (including your video list and notes) is stored in Google Firebase Cloud Firestore,
+        linked only to your account.</li>
+      <li><strong>Daily leaderboard and Live Library:</strong> Your nickname, chosen emoji, today's study minutes and question count, streak,
+        whether you are studying right now and your library seat are written to Google Firebase Realtime Database with a random user ID and
+        are visible to other users. Turning on “Hidden mode” stops this.</li>
+      <li><strong>Study rooms:</strong> If you join a room, your nickname, emoji, status (studying/break), subject, minutes and the cheer
+        messages you send are visible to people in that room.</li>
+      <li><strong>Feedback:</strong> If you send the “Suggestion &amp; Bug Report” form, your message, app version and device info
+        (screen size, browser info) are delivered to the developer via Telegram.</li>
     </ul>
 
     <h2>Third-Party Services</h2>
-    <p>This application does not use any analytics tools, advertising SDKs, or third-party services.</p>
+    <ul>
+      <li><strong>YouTube (Video Lessons):</strong> Video Lessons shows videos in YouTube's own player using YouTube API Services. While you
+        watch, YouTube/Google may collect data under their own policies. By using this feature you agree to the
+        <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>; see the
+        <a href="https://policies.google.com/privacy">Google Privacy Policy</a> for how Google handles data. The app does not block or alter YouTube ads.</li>
+      <li><strong>Google Firebase:</strong> Used for sign-in, cloud backup, the leaderboard and rooms
+        (<a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>).</li>
+      <li><strong>Google Fonts:</strong> Fonts are loaded from Google servers, which receive your IP address.</li>
+      <li><strong>Telegram:</strong> Used only to deliver feedback messages to the developer.</li>
+    </ul>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><strong>Notifications, exact alarms, vibration, start on boot:</strong> So timers, session bells and reminders ring on time.</li>
+      <li><strong>Keep screen awake and battery optimization exemption:</strong> So the app is not killed while a timer runs.</li>
+      <li><strong>Camera:</strong> To photograph mistake questions; photos stay on your device (and in your cloud backup if you turn it on).</li>
+      <li><strong>Internet:</strong> For the online features above.</li>
+    </ul>
+
+    <h2>Deleting Your Data</h2>
+    <p>Delete on-device data with Settings → “Delete All Data”. Remove your video list and notes inside Video Lessons. To delete your cloud
+      backup, account record or leaderboard/room records, send a request through the “Suggestion &amp; Bug Report” form; requests are
+      completed within 7 days. You can also revoke access via
+      <a href="https://security.google.com/settings/security/permissions">Google security settings</a>.</p>
 
     <h2>Children's Privacy</h2>
-    <p>This application does not knowingly collect data from children under the age of 13.</p>
+    <p>The app does not knowingly collect personal data from children under 13. Please use a nickname, not your real name, in the leaderboard and rooms.</p>
 
-    <h2>Contact</h2>
-    <p>If you have any questions, please feel free to reach out to us.</p>
+    <h2>Changes and Contact</h2>
+    <p>This policy is updated with new features; the date is shown at the top. For questions, use the in-app “Suggestion &amp; Bug Report” form.</p>
 
     <div class="footer">
       © 2026 Ders Takip · com.kpsstakip.app
