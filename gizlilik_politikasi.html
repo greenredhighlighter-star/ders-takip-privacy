@@ -107,7 +107,7 @@
   <div class="container">
     <div class="badge">Gizlilik Politikası · Privacy Policy</div>
     <h1>Ders Takip</h1>
-    <p class="subtitle">Son güncelleme / Last updated: 5 Aralık 2026 (v1.0.54)</p>
+    <p class="subtitle">Son güncelleme / Last updated: 12 Aralık 2026 (v1.0.56)</p>
 
     <!-- TÜRKÇE -->
     <div class="lang-divider"><span>🇹🇷 Türkçe</span></div>
@@ -133,7 +133,10 @@
       <li><strong>Çalışma odaları:</strong> Bir odaya katılırsan rumuzun, emojin, durumun (çalışıyor/mola), çalıştığın ders ve
         süren ile odaya yazdığın tebrik mesajları o odadaki kişilere görünür.</li>
       <li><strong>Geri bildirim:</strong> “Öneri &amp; Hata Bildir” formunu gönderirsen yazdığın mesaj, uygulama sürümü ve cihaz
-        bilgisi (ekran boyutu, tarayıcı bilgisi) geliştiriciye Telegram üzerinden iletilir.</li>
+        bilgisi (ekran boyutu, tarayıcı bilgisi) ile istersen yazdığın e-posta adresin, Cloudflare üzerindeki sunucumuzdan geçerek
+        geliştiriciye Telegram ile iletilir.</li>
+      <li><strong>Çökme raporu:</strong> Uygulama beklenmedik şekilde kapanırsa, sonraki açılışta teknik hata kaydı, uygulama sürümü
+        ve cihaz bilgisi aynı yolla geliştiriciye otomatik olarak gönderilir. Raporda adın, notların veya çalışma kayıtların yer almaz.</li>
     </ul>
 
     <h2>Üçüncü Taraf Hizmetler</h2>
@@ -146,7 +149,9 @@
       <li><strong>Google Firebase:</strong> Giriş, bulut yedeği, sıralama ve odalar için kullanılır
         (<a href="https://firebase.google.com/support/privacy">Firebase gizlilik bilgisi</a>).</li>
       <li><strong>Google Fonts:</strong> Yazı tipleri Google sunucularından yüklenir; bu sırada IP adresin Google'a ulaşır.</li>
-      <li><strong>Telegram:</strong> Yalnızca geri bildirim mesajlarını geliştiriciye iletmek için kullanılır.</li>
+      <li><strong>Cloudflare:</strong> Geri bildirim ve çökme raporlarını geliştiriciye aktaran sunucu burada çalışır. Aşırı gönderimi
+        önlemek için IP adresinden üretilen, adresi göstermeyen bir özet en fazla 24 saat tutulur.</li>
+      <li><strong>Telegram:</strong> Yalnızca geri bildirim mesajlarını ve çökme raporlarını geliştiriciye iletmek için kullanılır.</li>
     </ul>
 
     <h2>İzinler</h2>
@@ -192,7 +197,10 @@
       <li><strong>Study rooms:</strong> If you join a room, your nickname, emoji, status (studying/break), subject, minutes and the cheer
         messages you send are visible to people in that room.</li>
       <li><strong>Feedback:</strong> If you send the “Suggestion &amp; Bug Report” form, your message, app version and device info
-        (screen size, browser info) are delivered to the developer via Telegram.</li>
+        (screen size, browser info), plus your email address if you choose to enter it, pass through our server on Cloudflare and are
+        delivered to the developer via Telegram.</li>
+      <li><strong>Crash report:</strong> If the app closes unexpectedly, a technical error log, the app version and device info are sent to
+        the developer automatically the same way the next time you open it. The report does not contain your name, notes or study records.</li>
     </ul>
 
     <h2>Third-Party Services</h2>
@@ -204,7 +212,9 @@
       <li><strong>Google Firebase:</strong> Used for sign-in, cloud backup, the leaderboard and rooms
         (<a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>).</li>
       <li><strong>Google Fonts:</strong> Fonts are loaded from Google servers, which receive your IP address.</li>
-      <li><strong>Telegram:</strong> Used only to deliver feedback messages to the developer.</li>
+      <li><strong>Cloudflare:</strong> Hosts the server that passes feedback and crash reports to the developer. To prevent flooding, a
+        hash derived from the IP address, which does not reveal the address, is kept for at most 24 hours.</li>
+      <li><strong>Telegram:</strong> Used only to deliver feedback messages and crash reports to the developer.</li>
     </ul>
 
     <h2>Permissions</h2>
