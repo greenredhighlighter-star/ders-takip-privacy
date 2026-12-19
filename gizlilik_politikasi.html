@@ -107,7 +107,7 @@
   <div class="container">
     <div class="badge">Gizlilik Politikası · Privacy Policy</div>
     <h1>Ders Takip</h1>
-    <p class="subtitle">Son güncelleme / Last updated: 18 Aralık 2026</p>
+    <p class="subtitle">Son güncelleme / Last updated: 19 Aralık 2026</p>
 
     <!-- TÜRKÇE -->
     <div class="lang-divider"><span>🇹🇷 Türkçe</span></div>
@@ -139,6 +139,12 @@
       <li><strong>Çalışma odaları:</strong> Bir odaya katılırsan rumuzun, emojin, durumun (çalışıyor/mola), çalıştığın ders ve
         süren, özel odalarda başlattığın ortak geri sayım ile odaya yazdığın mesajlar ve tebrikler o odadaki kişilere görünür.
         Oda şifresi yalnızca uygulama içi girişi sınırlar; sohbete hassas kişisel bilgilerini yazmaman önerilir.</li>
+      <li><strong>Ortak Bul (çalışma ortağı ilanı):</strong> İlan verirsen rumuzun, emojin, hazırlandığın sınav ve alan, müsait olduğun
+        gün ve saatler, günlük ve haftalık hedefin, çalışma şeklin, kaç ortak aradığın ve uygulamayı en son ne zaman açtığın, rastgele kullanıcı kimliğinle Google
+        Firebase Realtime Database'e yazılır ve diğer kullanıcılara görünür. İlanın en fazla 14 gün listelenir, istediğin an kaldırabilirsin.
+        Birine istek gönderirsen aynı bilgiler yalnızca ilan sahibinin açabileceği şekilde telefonunda şifrelenir; kabul cevabı ve açılan odanın şifresi de böyle
+        gönderilir. Telefon numarası, okul, adres, fotoğraf ve sosyal medya hesabı istenmez. İlanın ya da cevap bekleyen isteğin varsa uygulama
+        kapalıyken de yaklaşık yarım saatte bir haber olup olmadığına bakılır.</li>
       <li><strong>Kullanıcı şikayeti ve engelleme:</strong> Bir kullanıcıyı engellediğinde engel listesi cihazında (bulut yedeğini
         açtıysan yedeğinde) saklanır ve o kişinin mesajları ile masası sana görünmez. “Şikayet Et ve Engelle” seçeneğini kullanırsan
         oda kodu, şikayet edilen kullanıcının rumuzu ve kimliği, seçtiğin sebep, eklediğin not ve o kullanıcının odadaki son mesajları
@@ -163,7 +169,7 @@
         <a href="https://www.youtube.com/t/terms">YouTube Hizmet Şartları</a>'nı kabul etmiş olursun; Google'ın verileri nasıl
         işlediği <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>'nda yazar.
         Uygulama YouTube reklamlarını engellemez veya değiştirmez.</li>
-      <li><strong>Google Firebase:</strong> Giriş, bulut yedeği, sıralama ve odalar için kullanılır
+      <li><strong>Google Firebase:</strong> Giriş, bulut yedeği, sıralama, odalar ve Ortak Bul için kullanılır
         (<a href="https://firebase.google.com/support/privacy">Firebase gizlilik bilgisi</a>).</li>
       <li><strong>Google Fonts:</strong> Yazı tipleri Google sunucularından yüklenir; bu sırada IP adresin Google'a ulaşır.</li>
       <li><strong>Cloudflare:</strong> Geri bildirim ve çökme raporlarını geliştiriciye aktaran sunucu burada çalışır. Aşırı gönderimi
@@ -173,7 +179,7 @@
 
     <h2>İzinler</h2>
     <ul>
-      <li><strong>Bildirim, tam zamanlı alarm, titreşim, cihaz açılınca başlatma:</strong> Sayaç, etüt zili ve hatırlatıcıların zamanında çalması için.</li>
+      <li><strong>Bildirim, tam zamanlı alarm, titreşim, cihaz açılınca başlatma:</strong> Sayaç, etüt zili ve hatırlatıcıların zamanında çalması, çalışma ortağı isteklerinin haber verilmesi için.</li>
       <li><strong>Ekranı açık tutma ve pil iyileştirmesinden muafiyet:</strong> Sayaç çalışırken uygulamanın kapanmaması için.</li>
       <li><strong>Kamera:</strong> Yanlış soru fotoğrafı çekmek için; fotoğraflar cihazında kalır (bulut yedeğini açarsan yedeğe dahil olabilir).</li>
       <li><strong>İnternet:</strong> Yukarıdaki çevrim içi özellikler için.</li>
@@ -218,6 +224,12 @@
       <li><strong>Study rooms:</strong> If you join a room, your nickname, emoji, status (studying/break), subject, minutes,
         any shared countdown timer you start in a private room, and the messages or cheers you send are visible to people in that
         room. Room passwords only restrict entry inside the app; please avoid sharing sensitive personal details in room chat.</li>
+      <li><strong>Find a Partner (study partner posts):</strong> If you post, your nickname, emoji, exam and field, the days and hours you are
+        free, your daily and weekly goals, how you want to study, how many partners you are looking for and when you last opened the app are written to Google Firebase Realtime
+        Database with your random user ID and are visible to other users. Your post is listed for up to 14 days and you can remove it at any
+        time. If you send someone a request, the same details are encrypted on your phone so that only the owner of the post can open them; the answer
+        and the password of the room that opens are sent the same way. Phone number, school, address, photo and social media accounts are never
+        asked for. While you have a post or an unanswered request, the app checks for news about every half hour even when it is closed.</li>
       <li><strong>Reporting and blocking users:</strong> When you block a user, your block list is stored on your device (and in
         your cloud backup if enabled) so their messages and desk are hidden from you. If you choose “Report and Block”, the room
         code, the reported user's nickname and ID, your selected reason, optional note and that user's recent room messages are
@@ -241,7 +253,7 @@
         watch, YouTube/Google may collect data under their own policies. By using this feature you agree to the
         <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>; see the
         <a href="https://policies.google.com/privacy">Google Privacy Policy</a> for how Google handles data. The app does not block or alter YouTube ads.</li>
-      <li><strong>Google Firebase:</strong> Used for sign-in, cloud backup, the leaderboard and rooms
+      <li><strong>Google Firebase:</strong> Used for sign-in, cloud backup, the leaderboard, rooms and Find a Partner
         (<a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>).</li>
       <li><strong>Google Fonts:</strong> Fonts are loaded from Google servers, which receive your IP address.</li>
       <li><strong>Cloudflare:</strong> Hosts the server that passes feedback and crash reports to the developer. To prevent flooding, a
@@ -251,7 +263,7 @@
 
     <h2>Permissions</h2>
     <ul>
-      <li><strong>Notifications, exact alarms, vibration, start on boot:</strong> So timers, session bells and reminders ring on time.</li>
+      <li><strong>Notifications, exact alarms, vibration, start on boot:</strong> So timers, session bells and reminders ring on time and study partner requests reach you.</li>
       <li><strong>Keep screen awake and battery optimization exemption:</strong> So the app is not killed while a timer runs.</li>
       <li><strong>Camera:</strong> To photograph mistake questions; photos stay on your device (and in your cloud backup if you turn it on).</li>
       <li><strong>Internet:</strong> For the online features above.</li>
